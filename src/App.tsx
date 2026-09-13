@@ -1,7 +1,6 @@
 import './App.css'
 import { AboutPage } from './pages/AboutPage'
 import { BlogPage } from './pages/BlogPage'
-import { HomePage } from './pages/HomePage'
 import { ProjectsPage } from './pages/ProjectsPage'
 
 function App() {
@@ -11,7 +10,7 @@ function App() {
   if (view === 'blog') return <BlogPage />
   if (view === 'projects') return <ProjectsPage />
 
-  return <HomePage />
+  return <AboutPage />
 }
 
 export default App
