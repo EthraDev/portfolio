@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Imperial Script', cursive;
+  --mono: ui-monospace, Consolas, monospace;
+  --script: 'Imperial Script', cursive;
+  --light: 'Outfit', sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  font-family: var(--sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Imperial Script', cursive !important;
+  font-optical-sizing: auto;
+}
+
+p,
+a {
+  font-family: 'Outfit', sans-serif !important;
+  font-weight: 300 !important;
+  font-optical-sizing: auto;
+}
+
+button,
+select {
+  font: inherit;
+}
