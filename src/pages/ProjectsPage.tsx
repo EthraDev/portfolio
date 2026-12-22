@@ -10,13 +10,43 @@ import site6 from '../assets/figma/site-6.png'
 import site7 from '../assets/figma/site-7.png'
 
 const descriptions = [
-  'Un projet personnel imaginé pour présenter mon parcours, mes projets et mon univers autrement qu’à travers un simple CV. J’ai conçu l’ensemble de la direction artistique et des maquettes sur Figma, avant de les intégrer et de développer le site avec React et TypeScript. L’objectif était de créer un portfolio qui me ressemble, à la fois professionnel, créatif et personnel.',
-  'Un projet personnel né d’une envie simple : regrouper au même endroit les recettes que mes amis et moi aimons préparer. L’application est développée avec Vue.js et dispose d’un backend en Python connecté à une base de données SQL, permettant notamment d’ajouter et de gérer facilement les différentes recettes.',
-  'Projet personnel imaginé pour créer une interface musicale qui me ressemble, tout en étant liée à mon compte Spotify. J’ai entièrement conçu l’interface et développé la partie frontend avec React, en revisitant l’expérience visuelle selon mes goûts. La partie backend est encore en cours d’exploration, certaines fonctionnalités souhaitées étant limitées par les possibilités et les conditions d’accès de l’API Spotify.',
-  'Un projet personnel consacré à ITZY, un groupe de K-pop qui occupe une place particulière pour moi. À travers leurs musiques, leurs paroles et leur univers visuel, elles transmettent des messages autour de la confiance en soi, de l’acceptation de soi et du regard des autres. Leur univers m’a beaucoup accompagnée et inspirée à une période où j’avais besoin de retrouver confiance en moi. J’ai donc voulu créer un site qui leur ressemble, tout en retranscrivant ce qu’elles représentent à mes yeux.',
-  'Un projet inspiré de l’univers d’Harry Potter, imaginé pour reproduire le plus fidèlement possible l’apparence de la Gazette du Sorcier. La maquette a d’abord été entièrement réalisée sur Figma, puis intégrée sur le web afin de lui donner vie grâce à différentes animations, notamment sur les sorts de Voldemort ou encore la carte du Maraudeur. L’objectif était de retrouver le côté vivant et magique du journal tout en travaillant sur une interface volontairement très différente d’un site web traditionnel.',
-  'Un wiki consacré à Stardew Valley, l’un de mes jeux préférés, créé pour regrouper différentes informations et guides utiles aux joueurs. J’ai voulu reprendre directement l’univers graphique du jeu afin de proposer une interface familière, colorée et cohérente avec son identité. Ce projet m’a permis de travailler sur l’organisation d’une quantité importante d’informations tout en conservant une navigation simple et agréable.',
-  'Projet réalisé au début de mes études pour une entreprise préparant l’ouverture de sa propre école. L’objectif était de concevoir et développer un site permettant de présenter l’établissement, ses formations et son univers afin d’accompagner son lancement. Réalisé entièrement from scratch en HTML, CSS et JavaScript, le site devait respecter la direction artistique fournie par le client tout en proposant une interface claire et adaptée à ses besoins.'
+  'Portfolio personnel conçu pour présenter mon parcours, mes projets et mon univers.',
+  'Application de recettes créée pour rassembler, partager et gérer les recettes de mes amis.',
+  'Interface musicale personnalisée reliée à Spotify ; certaines fonctionnalités restent à explorer en raison des limites d’accès.',
+  'Site hommage à ITZY, inspiré par leur univers et leurs messages autour de la confiance et de l’acceptation de soi.',
+  'Recréation animée de la Gazette du Sorcier, inspirée de l’univers Harry Potter.',
+  'Wiki Stardew Valley à l’interface inspirée du jeu, conçu pour réunir guides et informations dans une navigation claire.',
+  'Site conçu pour accompagner l’ouverture d’une école, présenter ses formations et respecter la direction artistique du client.'
+]
+
+const technologies = [
+  ['ReactJS', 'TypeScript', 'Figma'],
+  ['Vue.js', 'Python', 'SQL'],
+  ['ReactJS', 'Spotify API', 'Figma'],
+  ['ReactJS', 'TypeScript', 'Figma'],
+  ['WordPress', 'CSS', 'Figma'],
+  ['HTML brut', 'SCSS', 'Figma'],
+  ['PHP', 'Tailwind CSS', 'Figma'],
+]
+
+const subtitles = [
+  'Portfolio personnel',
+  'Application de recettes',
+  'Interface musicale',
+  'Site hommage',
+  'Recréation animée',
+  'Wiki Stardew Valley',
+  'Site pour école'
+]
+
+const links = [
+  'https://runelia-tb.fr/',
+  'https://www.figma.com/design/JNfJQ5f5vJIJ6Jgijewk9g/nourriture?node-id=0-1&p=f&t=z1VMtzxgCvm0F704-0',
+  'https://www.figma.com/design/42AvE7ke8Q4zIDLdaSoKDB/spotify?t=y6YeEzXVxikY3XHv-0',
+  'https://www.figma.com/design/nO2xvJ4sfZxgPxnQkuSScT/Itzy?node-id=0-1&p=f&t=xJ2FaJa9u07RmpU3-0',
+  'https://www.figma.com/proto/C4XhpqlCGtqScOQbOaOOkC?node-id=0-1&t=D7vLQnZpQdSIFb10-6',
+  'https://www.figma.com/design/8OIifsRsrTM5HFSLXzlq3f/Stardew-Valley?node-id=1-2&p=f&t=ryugmCSuD4NGGrUv-0',
+  'https://www.figma.com/design/osLnoCP8NzjEbfRKxwuRxm/Ecologica?m=auto&t=D7vLQnZpQdSIFb10-6'
 ]
 
 export function ProjectsPage() {
@@ -35,16 +65,20 @@ export function ProjectsPage() {
     <main className="projects-page">
       <Header />
 
-      <section className="intro">
-        <div className="intro-content">
-          <h1>My projects</h1>
-
-          <div className="intro-copy">
-            Created by myself
-            <br />
-            Mock-up on Figma
-            <br />
-            Repository on GitHub
+      <section className="projects-hero">
+        <div className="projects-hero-inner">
+          <div className="projects-hero-copy">
+            <p className="projects-eyebrow">My projects<span aria-hidden="true">✦</span></p>
+            <p className="projects-hero-role">From imagination to creation.</p>
+            <p className="projects-hero-description">
+              Une collection de projets personnels, professionnels et d'expérimentations, à la croisée du développement, de la créativité et de l'innovation.
+            </p>
+            <ul className="projects-tags" aria-label="Technologies">
+              <li>Full-stack</li>
+              <li>UI Design</li>
+              <li>Cloud & DevOps</li>
+              <li>AI & Innovation</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -75,8 +109,22 @@ export function ProjectsPage() {
               </div>
 
               <div className="project-note">
+                <p className="projects-eyebrow">{subtitles[index]}</p>
                 <h2>{titles[index]}</h2>
                 <p>{descriptions[index]}</p>
+                <ul className="projects-tags" aria-label="Technologies">
+                  {technologies[index].map((tech) => (
+                    <li key={tech}>{tech}</li>
+                  ))}
+                </ul>
+                <a
+                  href={links[index]}
+                  className="project-about-button home-button-secondary"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  ▶ About this project
+                </a>
               </div>
             </article>
           ))}
@@ -84,12 +132,26 @@ export function ProjectsPage() {
       </section>
 
       <section className="closing">
-        <h2>And every job and school projects...</h2>
+        <h3 className="projects-hero-role">Beyond personal projects</h3>
+        <p>Mes études et mon expérience professionnelle m'ont également permis de travailler sur des projets plus techniques.</p>
+        <ul className="closing-cards" aria-label="Domaines techniques">
+          <li className="closing-card">
+            <h4>Cloud &amp; DevOps</h4>
+            <p>Infrastructure, automatisation et déploiement.</p>
+          </li>
+          <li className="closing-card">
+            <h4>Backend &amp; Architecture</h4>
+            <p>API, microservices et conception logicielle.</p>
+          </li>
+          <li className="closing-card">
+            <h4>AI &amp; LLMOps</h4>
+            <p>Agents IA, serveurs MCP et expérimentation.</p>
+          </li>
+        </ul>
       </section>
 
       <div className="footer-bar">
-        <span>Be proud of yourself every time</span>
-        <span aria-hidden="true"> ★</span>
+        <span>Be proud of yourself every time ✧</span>
       </div>
 
       <Footer />
