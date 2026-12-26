@@ -5,12 +5,12 @@ import aboutArt from '../assets/figma/about-art.png'
 import portrait from '../assets/figma/home-portrait.png'
 import phone1 from '../assets/figma/phone-1.png'
 import phone2 from '../assets/figma/phone-2.png'
-import phone3 from '../assets/figma/phone-3.png'
+import phone4 from '../assets/figma/phone-4.png'
 
 const projects = [
+  { title: 'Runelia Librairie', type: 'Site web', description: 'Site de librairie numérique pour découvrir des livres, chercher et se renseigner sur les auteurs et leurs œuvres.', image: phone4, technologies: ['ReactJS', 'TypeScript', 'Figma'] },
   { title: 'ITZY', type: 'Site web', description: 'Un site consacré à un univers musical qui m’inspire.', image: phone1, technologies: ['Frontend', 'UI Design'] },
-  { title: 'Les Amicettes', type: 'Application full-stack', description: 'Une application pour centraliser et partager des recettes.', image: phone2, technologies: ['Vue.js', 'Python', 'SQL'] },
-  { title: 'SpotiMe', type: 'Interface musicale', description: 'Une expérience musicale personnalisée, inspirée de Spotify.', image: phone3, technologies: ['React', 'Figma'] },
+  { title: 'Les Amicettes', type: 'Application full-stack', description: 'Une application pour centraliser et partager des recettes.', image: phone2, technologies: ['Vue.js', 'Python', 'SQL'] }
 ]
 
 const skills = [

@@ -8,8 +8,10 @@ import site4 from '../assets/figma/site-4.png'
 import site5 from '../assets/figma/site-5.png'
 import site6 from '../assets/figma/site-6.png'
 import site7 from '../assets/figma/site-7.png'
+import site8 from '../assets/figma/site-8.png'
 
 const descriptions = [
+  'Site de librairie numérique pour découvrir des livres, chercher et se renseigner sur les auteurs et leurs œuvres.',
   'Portfolio personnel conçu pour présenter mon parcours, mes projets et mon univers.',
   'Application de recettes créée pour rassembler, partager et gérer les recettes de mes amis.',
   'Interface musicale personnalisée reliée à Spotify ; certaines fonctionnalités restent à explorer en raison des limites d’accès.',
@@ -21,6 +23,7 @@ const descriptions = [
 
 const technologies = [
   ['ReactJS', 'TypeScript', 'Figma'],
+  ['ReactJS', 'TypeScript', 'Figma'],
   ['Vue.js', 'Python', 'SQL'],
   ['ReactJS', 'Spotify API', 'Figma'],
   ['ReactJS', 'TypeScript', 'Figma'],
@@ -30,6 +33,7 @@ const technologies = [
 ]
 
 const subtitles = [
+  'Runelia Librairie',
   'Portfolio personnel',
   'Application de recettes',
   'Interface musicale',
@@ -40,6 +44,7 @@ const subtitles = [
 ]
 
 const links = [
+  'https://library.runelia-tb.fr/',
   'https://runelia-tb.fr/',
   'https://www.figma.com/design/JNfJQ5f5vJIJ6Jgijewk9g/nourriture?node-id=0-1&p=f&t=z1VMtzxgCvm0F704-0',
   'https://www.figma.com/design/42AvE7ke8Q4zIDLdaSoKDB/spotify?t=y6YeEzXVxikY3XHv-0',
@@ -50,8 +55,9 @@ const links = [
 ]
 
 export function ProjectsPage() {
-  const projects = [site1, site2, site3, site4, site5, site6, site7]
+  const projects = [site1, site2, site3, site4, site5, site6, site7, site8]
   const titles = [
+    'Runelia Librairie',
     'Mon portfolio',
     'Les Amicettes',
     'SpotiMe',
