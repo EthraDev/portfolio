@@ -48,7 +48,7 @@ const links = [
   'https://runelia-tb.fr/',
   'https://www.figma.com/design/JNfJQ5f5vJIJ6Jgijewk9g/nourriture?node-id=0-1&p=f&t=z1VMtzxgCvm0F704-0',
   'https://www.figma.com/design/42AvE7ke8Q4zIDLdaSoKDB/spotify?t=y6YeEzXVxikY3XHv-0',
-  'https://www.figma.com/design/nO2xvJ4sfZxgPxnQkuSScT/Itzy?node-id=0-1&p=f&t=xJ2FaJa9u07RmpU3-0',
+  'http://itzy.runelia-tb.fr/',
   'https://www.figma.com/proto/C4XhpqlCGtqScOQbOaOOkC?node-id=0-1&t=D7vLQnZpQdSIFb10-6',
   'https://www.figma.com/design/8OIifsRsrTM5HFSLXzlq3f/Stardew-Valley?node-id=1-2&p=f&t=ryugmCSuD4NGGrUv-0',
   'https://www.figma.com/design/osLnoCP8NzjEbfRKxwuRxm/Ecologica?m=auto&t=D7vLQnZpQdSIFb10-6'
