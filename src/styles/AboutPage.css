@@ -186,6 +186,7 @@
   place-items: center;
   padding: 22px;
   background: #efe3f6;
+  text-decoration: none;
 }
 .home-project-card-2 .home-project-preview { background: #fff5dc; }
 .home-project-card-3 .home-project-preview { background: #f9e3ed; }

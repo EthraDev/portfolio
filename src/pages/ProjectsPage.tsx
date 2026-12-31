@@ -24,7 +24,7 @@ const descriptions = [
 const technologies = [
   ['ReactJS', 'TypeScript', 'Figma'],
   ['ReactJS', 'TypeScript', 'Figma'],
-  ['Vue.js', 'Python', 'SQL'],
+  ['ReactJS', 'JSON', 'Figma'],
   ['ReactJS', 'Spotify API', 'Figma'],
   ['ReactJS', 'TypeScript', 'Figma'],
   ['WordPress', 'CSS', 'Figma'],
@@ -46,7 +46,7 @@ const subtitles = [
 const links = [
   'https://library.runelia-tb.fr/',
   'https://runelia-tb.fr/',
-  'https://www.figma.com/design/JNfJQ5f5vJIJ6Jgijewk9g/nourriture?node-id=0-1&p=f&t=z1VMtzxgCvm0F704-0',
+  'https://lvcuisine.runelia-tb.fr/',
   'https://www.figma.com/design/42AvE7ke8Q4zIDLdaSoKDB/spotify?t=y6YeEzXVxikY3XHv-0',
   'http://itzy.runelia-tb.fr/',
   'https://www.figma.com/proto/C4XhpqlCGtqScOQbOaOOkC?node-id=0-1&t=D7vLQnZpQdSIFb10-6',
@@ -110,9 +110,15 @@ export function ProjectsPage() {
         <div className="project-list">
           {projects.map((image, index) => (
             <article className={`project ${index % 2 ? 'right' : 'left'}`} key={image}>
-              <div className="project-media">
+              <a
+                className="project-media"
+                href={links[index]}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Ouvrir le projet ${titles[index]}`}
+              >
                 <img className="site-shot" src={image} alt={`${titles[index]} project preview`} />
-              </div>
+              </a>
 
               <div className="project-note">
                 <p className="projects-eyebrow">{subtitles[index]}</p>

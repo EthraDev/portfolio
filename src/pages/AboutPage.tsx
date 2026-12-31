@@ -8,9 +8,9 @@ import phone2 from '../assets/figma/phone-2.png'
 import phone4 from '../assets/figma/phone-4.png'
 
 const projects = [
-  { title: 'Runelia Librairie', type: 'Site web', description: 'Site de librairie numérique pour découvrir des livres, chercher et se renseigner sur les auteurs et leurs œuvres.', image: phone4, technologies: ['ReactJS', 'TypeScript', 'Figma'] },
-  { title: 'ITZY', type: 'Site web', description: 'Un site consacré à un univers musical qui m’inspire.', image: phone1, technologies: ['Frontend', 'UI Design'] },
-  { title: 'Les Amicettes', type: 'Application full-stack', description: 'Une application pour centraliser et partager des recettes.', image: phone2, technologies: ['Vue.js', 'Python', 'SQL'] }
+  { title: 'Runelia Librairie', type: 'Site web', description: 'Site de librairie numérique pour découvrir des livres, chercher et se renseigner sur les auteurs et leurs œuvres.', image: phone4, technologies: ['ReactJS', 'TypeScript', 'Figma'], href: 'https://library.runelia-tb.fr/' },
+  { title: 'ITZY', type: 'Site web', description: 'Un site consacré à un univers musical qui m’inspire.', image: phone1, technologies: ['ReactJS', 'Figma'], href: 'http://itzy.runelia-tb.fr/' },
+  { title: 'Les Amicettes', type: 'Application full-stack', description: 'Une application pour centraliser et partager des recettes.', image: phone2, technologies: ['ReactJS', 'JSON', 'Figma'], href: 'https://lvcuisine.runelia-tb.fr/' }
 ]
 
 const skills = [
@@ -71,11 +71,17 @@ export function AboutPage() {
         </div>
 
         <div className="home-project-grid">
-          {projects.map(({ title, type, description, image, technologies }, index) => (
+          {projects.map(({ title, type, description, image, technologies, href }, index) => (
             <article className={`home-project-card home-project-card-${index + 1}`} key={title}>
-              <div className="home-project-preview">
+              <a
+                className="home-project-preview"
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Ouvrir le projet ${title}`}
+              >
                 <img src={image} alt={`Aperçu mobile du projet ${title}`} width="383" height="554" loading="lazy" decoding="async" />
-              </div>
+              </a>
               <div className="home-project-content">
                 <p className="home-project-type">{type}</p>
                 <h3>{title}</h3>

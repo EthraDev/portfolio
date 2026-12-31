@@ -136,6 +136,16 @@
   overflow: hidden;
   background-color: transparent;
   border-radius: 34px;
+  text-decoration: none;
+}
+
+.project-media .site-shot {
+  transition: transform 220ms ease;
+}
+
+.project-media:hover .site-shot,
+.project-media:focus-visible .site-shot {
+  transform: translateY(-4px);
 }
 
 .project-media::before {
